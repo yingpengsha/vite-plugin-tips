@@ -7,7 +7,7 @@ export function ViteTips(rawOptions: Partial<ViteTipsOptions> = {}): Plugin {
   let config: ResolvedConfig
   const options: ViteTipsOptions = {
     connect: rawOptions.connect ?? true,
-    update: rawOptions.update ?? true,
+    update: rawOptions.update ?? false,
     disconnect: rawOptions.disconnect ?? true,
   }
 
